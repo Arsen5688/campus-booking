@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кампус · Бронирование ресурсов</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap brand"><b>Кампус</b><span>Университетские ресурсы</span></div></header>
+<main class="wrap">
+<h1>Бронирование ресурсов</h1>
+<p class="intro">Выберите свободное время в расписании и оформите бронь на учебный день.</p>
+<section><h2>Расписание</h2><p>Нажмите на свободный час, чтобы заполнить форму.</p><div class="scroll"><div id="schedule"></div></div>
+<div class="legend"><i></i>Свободно <i class="busy"></i>Занято</div></section>
+<div class="columns"><section><h2>Новая бронь</h2>
+<form id="form"><label>ID пользователя<input id="user" type="number" min="1" max="2147483647" required value="104"></label>
+<label>Ресурс<select id="resource"><option value="1">Ресурс 1</option><option value="2">Ресурс 2</option></select></label>
+<div class="times"><label>Начало<select id="start"></select></label><label>Конец<select id="end"></select></label></div>
+<button class="primary">Забронировать</button><output id="message" role="status"></output></form></section>
+<section><h2>Журнал бронирований</h2><p>Записи текущего сеанса. Обновление страницы вернёт исходные данные.</p>
+<div class="scroll"><table><thead><tr><th>Бронь</th><th>ID пользователя</th><th>Ресурс</th><th>Время</th><th>Статус</th></tr></thead><tbody id="log"></tbody></table></div></section></div>
+</main><script src="booking.js"></script><script src="app.js"></script></html>
