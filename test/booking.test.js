@@ -32,3 +32,9 @@ test("неверные параметры отклоняются без запи
     assert.deepEqual(rows, initial());
   }
 });
+
+test("обе границы рабочего дня доступны для брони", () => {
+  const rows = initial();
+  assert.equal(reserve(rows, 104, 1, 9, 10).start, 9);
+  assert.equal(reserve(rows, 104, 1, 17, 18).end, 18);
+});
